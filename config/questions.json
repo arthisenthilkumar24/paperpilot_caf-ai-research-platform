@@ -1,0 +1,67 @@
+[
+  {
+    "question_id": "task_objective",
+    "label": "Describe the primary task objective",
+    "type": "text",
+    "required": true,
+    "category": "objective"
+  },
+  {
+    "question_id": "target_audience",
+    "label": "Who is the target audience?",
+    "type": "text",
+    "required": true,
+    "category": "audience"
+  },
+  {
+    "question_id": "tone_style",
+    "label": "Select tone and style",
+    "type": "select",
+    "required": true,
+    "category": "tone",
+    "options": [
+      "Professional, precise, implementation-oriented",
+      "Research-focused and concise",
+      "Technical and audit-oriented",
+      "Executive summary style"
+    ]
+  },
+  {
+    "question_id": "constraints",
+    "label": "Select required constraints",
+    "type": "multi-select",
+    "required": true,
+    "category": "constraints",
+    "options": [
+      "No chatbot layout",
+      "Human-controlled workflow",
+      "No automatic variant ranking",
+      "No autonomous optimization",
+      "Trace every output to source fields",
+      "Manual review before export"
+    ]
+  },
+  {
+    "question_id": "output_structure",
+    "label": "Expected output structure",
+    "type": "text",
+    "required": false,
+    "category": "output"
+  },
+  {
+    "question_id": "risk_level",
+    "label": "Risk classification",
+    "type": "select",
+    "required": true,
+    "category": "risk",
+    "options": ["Low", "Medium", "High", "Critical"]
+  },
+  {
+    "question_id": "review_escalation",
+    "label": "Manual review escalation note",
+    "type": "text",
+    "required": false,
+    "category": "risk",
+    "visible_when": {"question_id": "risk_level", "values": ["High", "Critical"]}
+  }
+]

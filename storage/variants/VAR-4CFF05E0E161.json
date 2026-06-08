@@ -1,0 +1,11 @@
+{
+  "content": "Constraints:\n- No autonomous optimization\n- No automatic variant ranking\n\nTask Objective:\nCreate a deterministic implementation instruction.",
+  "context_id": "CTX-762A237D23FF",
+  "instruction_id": "INS-95597F4A3BA5",
+  "name": "Constraint first",
+  "parent_variant_id": null,
+  "structure": [
+    "constraints",
+    "task_objective"
+  ]
+}

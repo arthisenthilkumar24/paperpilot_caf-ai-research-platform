@@ -1,0 +1,4 @@
+{
+  "content": "Instruction Objective:\nCreate a deterministic implementation instruction.\n\nTarget Audience:\nInternal engineering reviewers\n\nConstraints:\n- No autonomous optimization\n- No automatic variant ranking\n\nTone:\nTechnical and audit-oriented\n\nExpected Output Format:\nObjective, Constraints, Output\n\nRisk Level:\nMedium\n\nReview Escalation:\n\n\nSystem Boundary:\nCAF structures supplied inputs only. It does not infer, optimize, rank, or decide.",
+  "context_id": "CTX-762A237D23FF"
+}

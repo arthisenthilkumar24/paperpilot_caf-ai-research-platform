@@ -1,0 +1,14 @@
+[
+  {
+    "template_id": "TPL-RESEARCH-V3",
+    "name": "Research operations instruction",
+    "version": "3.0",
+    "content": "Instruction Objective:\n{{task_objective}}\n\nTarget Audience:\n{{target_audience}}\n\nConstraints:\n{{constraints}}\n\nTone:\n{{tone_style}}\n\nExpected Output Format:\n{{output_structure}}\n\nRisk Level:\n{{risk_level}}\n\nReview Escalation:\n{{review_escalation}}\n\nSystem Boundary:\nCAF structures supplied inputs only. It does not infer, optimize, rank, or decide."
+  },
+  {
+    "template_id": "TPL-CONSTRAINT-FIRST",
+    "name": "Constraint-first instruction",
+    "version": "1.0",
+    "content": "Constraints:\n{{constraints}}\n\nInstruction Objective:\n{{task_objective}}\n\nTarget Audience:\n{{target_audience}}\n\nTone:\n{{tone_style}}\n\nExpected Output Format:\n{{output_structure}}\n\nRisk Level:\n{{risk_level}}"
+  }
+]

@@ -1,0 +1,14 @@
+{
+  "constraints": [
+    "No autonomous optimization",
+    "No automatic variant ranking"
+  ],
+  "context_id": "CTX-762A237D23FF",
+  "output_structure": "Objective, Constraints, Output",
+  "review_escalation": "",
+  "risk_level": "Medium",
+  "target_audience": "Internal engineering reviewers",
+  "task_objective": "Create a deterministic implementation instruction.",
+  "template_id": "TPL-RESEARCH-V3",
+  "tone_style": "Technical and audit-oriented"
+}
